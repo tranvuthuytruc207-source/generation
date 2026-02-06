@@ -1,0 +1,5 @@
+{
+  "name": "UK Pronunciation Generator",
+  "description": "An application that generates UK English pronunciation for any word, phrase, or sentence. Users can listen, download the audio, or copy a link for use in apps like Anki.",
+  "requestFramePermissions": []
+}
